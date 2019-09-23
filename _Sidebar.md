@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Commands for Insteon PLM Node](Commands-for-Insteon-PLM-Node)
   * [Modem Commands](Commands-for-Insteon-PLM-Node#modem-commands)
-  * [PLM Node Commands](Commands-for-Insteon-PLM-Node#device-commands)
+  * [Device Commands](Commands-for-Insteon-PLM-Node#device-commands)
   * [Group Commands](Commands-for-Insteon-PLM-Node#group-commands)
   * [Linking Commands](Commands-for-Insteon-PLM-Node#linking-commands)
