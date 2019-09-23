@@ -1,6 +1,7 @@
-# Commands for Insteon PLM Node
 
-## Info
+## Insteon Modem Commands
+
+### Info
 
 Request
 ```json
@@ -24,7 +25,7 @@ Response
 }
 ```
 
-## Config
+### Config
 
 Request
 ```json
@@ -48,7 +49,7 @@ Response
 }
 ```
 
-## Links
+### Links
 
 ```json
 {
@@ -77,7 +78,7 @@ Response
 }
 ```
 
-## Sync Info
+### Sync Info
 
 Request
 ```json
@@ -101,7 +102,7 @@ Response
 }
 ```
 
-## Sync Config
+### Sync Config
 
 Request
 ```json
@@ -125,7 +126,7 @@ Response
 }
 ```
 
-## Sync Links
+### Sync Links
 
 ```json
 {
@@ -154,9 +155,83 @@ Response
 }
 ```
 
-## Reset
+### Set Config
 
-## Sleep
+```json
+{
+	"topic": "setConfig",
+	"payload": {
+		"autoLinking": true,
+		"monitorMode": true,
+		"autoLED": false,
+		"deadman": true
+	}
+}
+```
+
+Response
+```json
+{
+  "topic": "setConfig",
+  "payload": {
+    "type": 107,
+    "autoLinking": true,
+    "monitorMode": true,
+    "autoLED": false,
+    "deadman": true,
+    "ack": true
+  }
+}
+```
+
+### Set Category
+
+```json
+{
+	"topic": "setCategory",
+	"payload": [0x03, 0x20],
+	"firmware": 0x3A
+}
+```
+
+Response
+```json
+{
+  "topic": "setCategory",
+  "payload": {
+    "type": 102,
+    "devcat": 3,
+    "subcat": 32,
+    "firmware": 58,
+    "ack": true
+  },
+  "firmware": 58
+}
+```
+
+### Set LED
+
+```json
+{
+	"topic": "setLed",
+	"payload": false
+}
+```
+
+Response
+```json
+{
+  "topic": "setLed",
+  "payload": {
+    "type": 109,
+    "ack": true
+  }
+}
+```
+
+### Reset
+
+### Sleep
 
 ```json
 {
@@ -177,7 +252,7 @@ Response
 }
 ```
 
-## Wake
+### Wake
 
 ```json
 {
@@ -195,7 +270,7 @@ Response
 }
 ```
 
-## Close
+### Close
 ```json
 {
 	"topic": "close"
@@ -209,7 +284,9 @@ Response
 }
 ```
 
-## Command
+## Insteon Device Commands
+
+### Command
 
 ```json
 {
@@ -236,7 +313,7 @@ Response
 }
 ```
 
-## Extended Command
+### Extended Command
 ```json
 {
 	"topic": "extendedCommand",
@@ -266,7 +343,9 @@ Response
 }
 ```
 
-## Group Command
+## Insteon Group Commands
+
+### Group Command
 ```json
 {
   "payload": [0x11, 0xFF],
@@ -289,8 +368,9 @@ Response
 }
 ```
 
+## Linking Commands
 
-## Start Linking
+### Start Linking
 
 ```json
 {
@@ -314,7 +394,7 @@ Response
 }
 ```
 
-## Stop Linking
+### Stop Linking
 
 ```json
 {
@@ -328,80 +408,6 @@ Response
   "topic": "stopLinking",
   "payload": {
     "type": 101,
-    "ack": true
-  }
-}
-```
-
-## Set Config
-
-```json
-{
-	"topic": "setConfig",
-	"payload": {
-		"autoLinking": true,
-		"monitorMode": true,
-		"autoLED": false,
-		"deadman": true
-	}
-}
-```
-
-Response
-```json
-{
-  "topic": "setConfig",
-  "payload": {
-    "type": 107,
-    "autoLinking": true,
-    "monitorMode": true,
-    "autoLED": false,
-    "deadman": true,
-    "ack": true
-  }
-}
-```
-
-## Set Category
-
-```json
-{
-	"topic": "setCategory",
-	"payload": [0x03, 0x20],
-	"firmware": 0x3A
-}
-```
-
-Response
-```json
-{
-  "topic": "setCategory",
-  "payload": {
-    "type": 102,
-    "devcat": 3,
-    "subcat": 32,
-    "firmware": 58,
-    "ack": true
-  },
-  "firmware": 58
-}
-```
-
-## Set LED
-
-```json
-{
-	"topic": "setLed",
-	"payload": false
-}
-```
-
-Response
-```json
-{
-  "topic": "setLed",
-  "payload": {
-    "type": 109,
     "ack": true
   }
 }
