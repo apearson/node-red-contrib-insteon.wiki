@@ -1,5 +1,5 @@
 
-## Insteon Modem Commands
+## Modem Commands
 
 ### Info
 
@@ -284,7 +284,7 @@ Response
 }
 ```
 
-## Insteon Device Commands
+## Device Commands
 
 ### Command
 
@@ -343,7 +343,7 @@ Response
 }
 ```
 
-## Insteon Group Commands
+## Group Commands
 
 ### Group Command
 ```json
