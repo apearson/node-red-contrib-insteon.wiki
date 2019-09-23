@@ -14,4 +14,4 @@ This node is the main node for interacting with the modem directly.  It has the 
 **Payload**: The body of the command
 
 ### Commands Examples
-Command examples can be found in [Commands-for-Insteon-PLM-Node](Commands-for-Insteon-PLM-Node)
+Command examples can be found in [Commands for Insteon PLM Node](Commands-for-Insteon-PLM-Node)
