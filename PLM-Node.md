@@ -431,7 +431,7 @@ Response
 }
 ```
 
-### Add Link
+### Delete Link
 
 ```json
 {
