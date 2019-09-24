@@ -412,3 +412,39 @@ Response
   }
 }
 ```
+
+### Add Link
+
+```json
+{
+	"topic": "addLink",
+	"device": [0x42, 0x42, 0x42],
+        "group": 0x00,
+	"type": 0x01,
+}
+```
+
+Response
+```json
+{
+  "topic": "addLink"
+}
+```
+
+### Add Link
+
+```json
+{
+	"topic": "deleteLink",
+	"device": [0x42, 0x42, 0x42],
+        "group": 0x00,
+	"type": 0x01,
+}
+```
+
+Response
+```json
+{
+  "topic": "deleteLink"
+}
+```
